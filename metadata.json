@@ -1,0 +1,6 @@
+{
+  "name": "Sesson Strategic Solutions LLC",
+  "description": "Veteran-owned consulting firm providing military training, leadership development, Section 508 compliance, and professional seminars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
