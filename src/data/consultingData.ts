@@ -1,3 +1,7 @@
+import heroStrategicAdvisory from '../assets/images/hero_strategic_advisory_1796550016588.jpg';
+import heroMissionPlanning from '../assets/images/hero_mission_planning_1796550018493.jpg';
+import heroDigitalCompliance from '../assets/images/hero_digital_compliance_1796550017556.jpg';
+
 export interface HeroSlide {
   id: string;
   indexLabel: string;
@@ -42,7 +46,7 @@ export const COMPANY_INFO = {
   name: 'Sesson Strategic Solutions LLC',
   shortName: 'Sesson Strategic Solutions',
   tagline: 'Mission-Focused. Results-Driven.',
-  logoPath: '/assets/aistudio/Sesson_Strategic_Solutions_Logo_f31f41a0.png',
+  logoPath: './assets/aistudio/Sesson_Strategic_Solutions_Logo_f31f41a0.png',
   email: 'contact@sessonstrategicsolutions.com',
   phone: '(800) 555-0194',
   phoneHref: 'tel:+18005550194',
@@ -67,7 +71,7 @@ export const HERO_SLIDES: HeroSlide[] = [
       'Section 508 audits & document remediation',
       'Workforce readiness & leadership seminars',
     ],
-    backgroundImage: '/src/assets/images/hero_strategic_advisory_1796550016588.jpg',
+    backgroundImage: heroStrategicAdvisory,
     backgroundAlt: 'Modern Washington DC federal consulting headquarters atrium at dusk',
   },
   {
@@ -86,7 +90,7 @@ export const HERO_SLIDES: HeroSlide[] = [
       'Scenario-based exercise development & facilitation',
       'NCO, officer, and civilian leadership development',
     ],
-    backgroundImage: '/src/assets/images/hero_mission_planning_1796550018493.jpg',
+    backgroundImage: heroMissionPlanning,
     backgroundAlt: 'Executive strategy and mission planning conference room overlooking city twilight skyline',
   },
   {
@@ -105,7 +109,7 @@ export const HERO_SLIDES: HeroSlide[] = [
       'Website & web application Section 508 evaluations',
       'Role-based accessibility consulting & team training',
     ],
-    backgroundImage: '/src/assets/images/hero_digital_compliance_1796550017556.jpg',
+    backgroundImage: heroDigitalCompliance,
     backgroundAlt: 'Contemporary federal technology and digital accessibility consulting studio',
   },
 ];
